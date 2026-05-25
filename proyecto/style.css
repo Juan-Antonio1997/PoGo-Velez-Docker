@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+}
+
+.pageTitle {
+    text-align: center;
+}
+
+.navList {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333333;
+}
+
+/* Hago que los enlaces de la barra de navegación aparezcan en la derecha 
+(pero con el orden inverso al introducido en el documento HTML */
+.navElement {
+    float: right;
+}
+
+.navElement a, .navElement span {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.navElement a:hover {
+    background-color: #111111;
+}
+
+section {
+    text-align: center;
+}
+
+.createList {
+    padding: 10px 16px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+article {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.listLink, .titleLink, .buttonLink {
+    text-decoration: none;
+    color: black;
+}
+
+.pokeList {
+    border: 1px solid black;
+    width: 25%;
+    min-width: 150px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.noLists {
+    font-size: larger;
+    width: 100%;
+    margin-bottom: 20px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+/* Hago que la posición del div con esta clase sea relativa para poder 
+mostrar los iconos de variocolor, oscuro, dinamax y gigamax en
+una posición parecida a la que tienen en el juego usando la posición 
+absoluta en cada icono */
+
+.pokemonIcon {
+    position: relative;
+}
+
+.shinyIcon {
+    position: absolute;
+    top: 5%;
+    left: 5%;
+}
+
+.shadowIcon {
+    position: absolute;
+    bottom: 5%;
+    left: 0%;
+}
+
+.maxIcon {
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    z-index: -1;
+}
+
+/* Hago que la caja de alerta sea un grid para mostrar el botón 
+de cierre a la derecha, y le doy color a los tipos de alertas 
+que pueden aparecer en la página */
+
+.alertBox {
+    display: grid;
+    width: auto;
+    justify-content: center;
+    opacity: 1;
+    transition: opacity 0.6s;
+}
+
+.alertSuccess {
+    padding: 20px;
+    background-color: #04AA6D;
+    color: white;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.alertError {
+    padding: 20px;
+    background-color: #F44336;
+    color: white;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+/* Le doy una animación al icono de cierre para que, 
+al pasar el ratón sobre él, su color cambie de blanco
+a negro */
+
+.closeAlertBtn {
+    margin-left: 15px;
+    color: white;
+    font-weight: bold;
+    float: right;
+    font-size: 22px;
+    line-height: 22.5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.closeAlertBtn:hover {
+    color: black;
+}
+
+footer {
+    text-align: center;
+    background-color: gray;
+    color: white;
+    padding: 5px;
+    margin-top: 10px;
+}
